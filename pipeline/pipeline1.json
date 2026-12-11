@@ -50,7 +50,7 @@
 						"referenceName": "landing_file",
 						"type": "DatasetReference",
 						"parameters": {
-							"container": "landing ",
+							"container": "landing",
 							"folder": "test"
 						}
 					}
